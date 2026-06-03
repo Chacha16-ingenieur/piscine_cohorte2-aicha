@@ -31,3 +31,4 @@ air_ABC= (AB * BC) / 2
 air_ABCD = 2 * air_ABC
 print("l'air du quadrilatere est :", round(float(air_ABCD ), 2))
 
+# Revise le jour3 .
